@@ -1,0 +1,8 @@
+{
+  "name": "portofolio-kang-djoko",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "esbuild web/upload.js --bundle --minify --format=iife --outfile=public/upload.js" },
+  "dependencies": { "@upstash/redis": "^1.34.0", "@vercel/blob": "^1.0.0" },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}
